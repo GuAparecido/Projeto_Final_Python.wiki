@@ -44,4 +44,8 @@ Transforma o arquivo que criamos em CSV, o ".sep = ;" é um parâmetro que defin
 `.split()`
 Separa um string em uma lista de substrings a partir de um caracter.
 
+`.explode()`
+Esse método converte cada elemento da coluna especificada em uma linha.
 
+`.reset_index(drop=True)`
+Esse método permite que você redefina o índice de volta para os índices padrões 0, 1, 2. Por padrão mantém os antigos quando (drop = true).
